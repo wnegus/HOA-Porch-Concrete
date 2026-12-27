@@ -9,8 +9,9 @@
   body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #eaf2fb; color: #1a1a1a; min-height: 100vh; }
 
   header { background: #fff; border-bottom: 1px solid #e0ddd6; padding: 1.25rem 1.5rem; text-align: center; position: sticky; top: 0; z-index: 100; }
-  header h1 { font-size: 1.2rem; font-weight: 600; color: #1a1a1a; }
+  header h1 { font-size: 1.2rem; font-weight: 600; color: #1D4ED8; }
   header p { font-size: 0.85rem; color: #6b6860; margin-top: 0.2rem; }
+  .demo-update-badge { display: inline-block; margin-top: 0.45rem; background: #1D4ED8; color: #fff; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.02em; padding: 3px 10px; border-radius: 99px; }
   .header-admin-link { position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); font-size: 0.75rem; color: #bbb; cursor: pointer; text-decoration: underline; background: none; border: none; }
 
   .instructions { background: #fff8ed; border: 1px solid #e8c97a; border-radius: 10px; padding: 1rem 1.25rem; margin: 1.25rem 1.25rem 0; font-size: 0.875rem; color: #5a4a1a; line-height: 1.5; }
@@ -106,6 +107,7 @@
   <header style="position:relative;">
     <h1>HOA Architectural Committee</h1>
     <p>Concrete Color Selection Vote</p>
+    <span class="demo-update-badge">Demo Update — Dec 2026</span>
     <button class="header-admin-link" onclick="openAdminPrompt()">admin</button>
   </header>
   <div class="instructions">
@@ -127,6 +129,7 @@
   <header style="position:relative;">
     <h1>HOA Architectural Committee</h1>
     <p>Voting Results</p>
+    <span class="demo-update-badge">Demo Update — Dec 2026</span>
     <button class="header-admin-link" onclick="openAdminPrompt()">admin</button>
   </header>
   <div class="results-page">
